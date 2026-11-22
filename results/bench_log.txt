@@ -1,0 +1,1132 @@
+=== суита bench3 ===
+bench3 n=500 T=1 rep=1: 0.080686 с
+bench3 n=500 T=1 rep=2: 0.075852 с
+bench3 n=500 T=1 rep=3: 0.092153 с
+bench3 n=500 T=1 rep=4: 0.074205 с
+bench3 n=500 T=1 rep=5: 0.102382 с
+bench3 n=500 T=2 rep=1: 0.043103 с
+bench3 n=500 T=2 rep=2: 0.049500 с
+bench3 n=500 T=2 rep=3: 0.044552 с
+bench3 n=500 T=2 rep=4: 0.049085 с
+bench3 n=500 T=2 rep=5: 0.044910 с
+bench3 n=500 T=3 rep=1: 0.030363 с
+bench3 n=500 T=3 rep=2: 0.038234 с
+bench3 n=500 T=3 rep=3: 0.048996 с
+bench3 n=500 T=3 rep=4: 0.054164 с
+bench3 n=500 T=3 rep=5: 0.034293 с
+bench3 n=500 T=4 rep=1: 0.033893 с
+bench3 n=500 T=4 rep=2: 0.026001 с
+bench3 n=500 T=4 rep=3: 0.034244 с
+bench3 n=500 T=4 rep=4: 0.023371 с
+bench3 n=500 T=4 rep=5: 0.031463 с
+bench3 n=500 T=5 rep=1: 0.025256 с
+bench3 n=500 T=5 rep=2: 0.024571 с
+bench3 n=500 T=5 rep=3: 0.034117 с
+bench3 n=500 T=5 rep=4: 0.026249 с
+bench3 n=500 T=5 rep=5: 0.028368 с
+bench3 n=500 T=6 rep=1: 0.037084 с
+bench3 n=500 T=6 rep=2: 0.030928 с
+bench3 n=500 T=6 rep=3: 0.027051 с
+bench3 n=500 T=6 rep=4: 0.024115 с
+bench3 n=500 T=6 rep=5: 0.020918 с
+bench3 n=500 T=7 rep=1: 0.023184 с
+bench3 n=500 T=7 rep=2: 0.023260 с
+bench3 n=500 T=7 rep=3: 0.023321 с
+bench3 n=500 T=7 rep=4: 0.024434 с
+bench3 n=500 T=7 rep=5: 0.023675 с
+bench3 n=500 T=8 rep=1: 0.021992 с
+bench3 n=500 T=8 rep=2: 0.022104 с
+bench3 n=500 T=8 rep=3: 0.021735 с
+bench3 n=500 T=8 rep=4: 0.020759 с
+bench3 n=500 T=8 rep=5: 0.021656 с
+bench3 n=500 T=9 rep=1: 0.020451 с
+bench3 n=500 T=9 rep=2: 0.018585 с
+bench3 n=500 T=9 rep=3: 0.019123 с
+bench3 n=500 T=9 rep=4: 0.019430 с
+bench3 n=500 T=9 rep=5: 0.022181 с
+bench3 n=500 T=10 rep=1: 0.018305 с
+bench3 n=500 T=10 rep=2: 0.021781 с
+bench3 n=500 T=10 rep=3: 0.021121 с
+bench3 n=500 T=10 rep=4: 0.017518 с
+bench3 n=500 T=10 rep=5: 0.017778 с
+bench3 n=500 T=11 rep=1: 0.018960 с
+bench3 n=500 T=11 rep=2: 0.019886 с
+bench3 n=500 T=11 rep=3: 0.018317 с
+bench3 n=500 T=11 rep=4: 0.017059 с
+bench3 n=500 T=11 rep=5: 0.020411 с
+bench3 n=500 T=12 rep=1: 0.025228 с
+bench3 n=500 T=12 rep=2: 0.023550 с
+bench3 n=500 T=12 rep=3: 0.026071 с
+bench3 n=500 T=12 rep=4: 0.021819 с
+bench3 n=500 T=12 rep=5: 0.019107 с
+bench3 n=500 T=14 rep=1: 0.022279 с
+bench3 n=500 T=14 rep=2: 0.022640 с
+bench3 n=500 T=14 rep=3: 0.018990 с
+bench3 n=500 T=14 rep=4: 0.025040 с
+bench3 n=500 T=14 rep=5: 0.022000 с
+bench3 n=500 T=16 rep=1: 0.022163 с
+bench3 n=500 T=16 rep=2: 0.021246 с
+bench3 n=500 T=16 rep=3: 0.021594 с
+bench3 n=500 T=16 rep=4: 0.019988 с
+bench3 n=500 T=16 rep=5: 0.020543 с
+bench3 n=500 T=18 rep=1: 0.021715 с
+bench3 n=500 T=18 rep=2: 0.023269 с
+bench3 n=500 T=18 rep=3: 0.020537 с
+bench3 n=500 T=18 rep=4: 0.022983 с
+bench3 n=500 T=18 rep=5: 0.018946 с
+bench3 n=500 T=20 rep=1: 0.018092 с
+bench3 n=500 T=20 rep=2: 0.017497 с
+bench3 n=500 T=20 rep=3: 0.018364 с
+bench3 n=500 T=20 rep=4: 0.022898 с
+bench3 n=500 T=20 rep=5: 0.018730 с
+bench3 n=500 T=22 rep=1: 0.019529 с
+bench3 n=500 T=22 rep=2: 0.020212 с
+bench3 n=500 T=22 rep=3: 0.016430 с
+bench3 n=500 T=22 rep=4: 0.016320 с
+bench3 n=500 T=22 rep=5: 0.017378 с
+bench3 n=500 T=24 rep=1: 0.016898 с
+bench3 n=500 T=24 rep=2: 0.018740 с
+bench3 n=500 T=24 rep=3: 0.018304 с
+bench3 n=500 T=24 rep=4: 0.017885 с
+bench3 n=500 T=24 rep=5: 0.022306 с
+bench3 n=500 T=48 rep=1: 0.021251 с
+bench3 n=500 T=48 rep=2: 0.024644 с
+bench3 n=500 T=48 rep=3: 0.018745 с
+bench3 n=500 T=48 rep=4: 0.016617 с
+bench3 n=500 T=48 rep=5: 0.016778 с
+bench3 n=500 T=96 rep=1: 0.016610 с
+bench3 n=500 T=96 rep=2: 0.016463 с
+bench3 n=500 T=96 rep=3: 0.019155 с
+bench3 n=500 T=96 rep=4: 0.015854 с
+bench3 n=500 T=96 rep=5: 0.016107 с
+bench3 n=1000 T=1 rep=1: 0.870515 с
+bench3 n=1000 T=1 rep=2: 0.825698 с
+bench3 n=1000 T=1 rep=3: 0.948405 с
+bench3 n=1000 T=1 rep=4: 0.895317 с
+bench3 n=1000 T=1 rep=5: 0.886827 с
+bench3 n=1000 T=2 rep=1: 0.479886 с
+bench3 n=1000 T=2 rep=2: 0.498644 с
+bench3 n=1000 T=2 rep=3: 0.449949 с
+bench3 n=1000 T=2 rep=4: 0.472463 с
+bench3 n=1000 T=2 rep=5: 0.532072 с
+bench3 n=1000 T=3 rep=1: 0.320501 с
+bench3 n=1000 T=3 rep=2: 0.350600 с
+bench3 n=1000 T=3 rep=3: 0.343779 с
+bench3 n=1000 T=3 rep=4: 0.367162 с
+bench3 n=1000 T=3 rep=5: 0.386476 с
+bench3 n=1000 T=4 rep=1: 0.304968 с
+bench3 n=1000 T=4 rep=2: 0.306767 с
+bench3 n=1000 T=4 rep=3: 0.314930 с
+bench3 n=1000 T=4 rep=4: 0.289508 с
+bench3 n=1000 T=4 rep=5: 0.271257 с
+bench3 n=1000 T=5 rep=1: 0.249802 с
+bench3 n=1000 T=5 rep=2: 0.227726 с
+bench3 n=1000 T=5 rep=3: 0.238384 с
+bench3 n=1000 T=5 rep=4: 0.221300 с
+bench3 n=1000 T=5 rep=5: 0.249540 с
+bench3 n=1000 T=6 rep=1: 0.206743 с
+bench3 n=1000 T=6 rep=2: 0.205598 с
+bench3 n=1000 T=6 rep=3: 0.205880 с
+bench3 n=1000 T=6 rep=4: 0.199766 с
+bench3 n=1000 T=6 rep=5: 0.205059 с
+bench3 n=1000 T=7 rep=1: 0.188303 с
+bench3 n=1000 T=7 rep=2: 0.173385 с
+bench3 n=1000 T=7 rep=3: 0.189114 с
+bench3 n=1000 T=7 rep=4: 0.176798 с
+bench3 n=1000 T=7 rep=5: 0.177312 с
+bench3 n=1000 T=8 rep=1: 0.174408 с
+bench3 n=1000 T=8 rep=2: 0.215716 с
+bench3 n=1000 T=8 rep=3: 0.200986 с
+bench3 n=1000 T=8 rep=4: 0.216388 с
+bench3 n=1000 T=8 rep=5: 0.198828 с
+bench3 n=1000 T=9 rep=1: 0.187033 с
+bench3 n=1000 T=9 rep=2: 0.165624 с
+bench3 n=1000 T=9 rep=3: 0.164702 с
+bench3 n=1000 T=9 rep=4: 0.178148 с
+bench3 n=1000 T=9 rep=5: 0.163170 с
+bench3 n=1000 T=10 rep=1: 0.157254 с
+bench3 n=1000 T=10 rep=2: 0.178106 с
+bench3 n=1000 T=10 rep=3: 0.156055 с
+bench3 n=1000 T=10 rep=4: 0.153060 с
+bench3 n=1000 T=10 rep=5: 0.158847 с
+bench3 n=1000 T=11 rep=1: 0.139585 с
+bench3 n=1000 T=11 rep=2: 0.158165 с
+bench3 n=1000 T=11 rep=3: 0.148457 с
+bench3 n=1000 T=11 rep=4: 0.165998 с
+bench3 n=1000 T=11 rep=5: 0.180347 с
+bench3 n=1000 T=12 rep=1: 0.223678 с
+bench3 n=1000 T=12 rep=2: 0.204569 с
+bench3 n=1000 T=12 rep=3: 0.168741 с
+bench3 n=1000 T=12 rep=4: 0.168691 с
+bench3 n=1000 T=12 rep=5: 0.143849 с
+bench3 n=1000 T=14 rep=1: 0.150954 с
+bench3 n=1000 T=14 rep=2: 0.152685 с
+bench3 n=1000 T=14 rep=3: 0.141549 с
+bench3 n=1000 T=14 rep=4: 0.154700 с
+bench3 n=1000 T=14 rep=5: 0.158435 с
+bench3 n=1000 T=16 rep=1: 0.154653 с
+bench3 n=1000 T=16 rep=2: 0.153570 с
+bench3 n=1000 T=16 rep=3: 0.171373 с
+bench3 n=1000 T=16 rep=4: 0.166491 с
+bench3 n=1000 T=16 rep=5: 0.155247 с
+bench3 n=1000 T=18 rep=1: 0.159091 с
+bench3 n=1000 T=18 rep=2: 0.147773 с
+bench3 n=1000 T=18 rep=3: 0.155804 с
+bench3 n=1000 T=18 rep=4: 0.148581 с
+bench3 n=1000 T=18 rep=5: 0.144544 с
+bench3 n=1000 T=20 rep=1: 0.157441 с
+bench3 n=1000 T=20 rep=2: 0.166573 с
+bench3 n=1000 T=20 rep=3: 0.200801 с
+bench3 n=1000 T=20 rep=4: 0.178370 с
+bench3 n=1000 T=20 rep=5: 0.176167 с
+bench3 n=1000 T=22 rep=1: 0.178484 с
+bench3 n=1000 T=22 rep=2: 0.158018 с
+bench3 n=1000 T=22 rep=3: 0.166497 с
+bench3 n=1000 T=22 rep=4: 0.166354 с
+bench3 n=1000 T=22 rep=5: 0.161745 с
+bench3 n=1000 T=24 rep=1: 0.160916 с
+bench3 n=1000 T=24 rep=2: 0.162647 с
+bench3 n=1000 T=24 rep=3: 0.165423 с
+bench3 n=1000 T=24 rep=4: 0.158463 с
+bench3 n=1000 T=24 rep=5: 0.172539 с
+bench3 n=1000 T=48 rep=1: 0.158987 с
+bench3 n=1000 T=48 rep=2: 0.149742 с
+bench3 n=1000 T=48 rep=3: 0.159683 с
+bench3 n=1000 T=48 rep=4: 0.151506 с
+bench3 n=1000 T=48 rep=5: 0.153598 с
+bench3 n=1000 T=96 rep=1: 0.155148 с
+bench3 n=1000 T=96 rep=2: 0.153737 с
+bench3 n=1000 T=96 rep=3: 0.148323 с
+bench3 n=1000 T=96 rep=4: 0.176496 с
+bench3 n=1000 T=96 rep=5: 0.166694 с
+bench3 n=2000 T=1 rep=1: 8.825163 с
+bench3 n=2000 T=1 rep=2: 7.750523 с
+bench3 n=2000 T=1 rep=3: 8.408402 с
+bench3 n=2000 T=1 rep=4: 8.147641 с
+bench3 n=2000 T=1 rep=5: 7.675772 с
+bench3 n=2000 T=2 rep=1: 4.546899 с
+bench3 n=2000 T=2 rep=2: 3.977106 с
+bench3 n=2000 T=2 rep=3: 4.227631 с
+bench3 n=2000 T=2 rep=4: 4.063026 с
+bench3 n=2000 T=2 rep=5: 4.128596 с
+bench3 n=2000 T=3 rep=1: 2.913688 с
+bench3 n=2000 T=3 rep=2: 3.051729 с
+bench3 n=2000 T=3 rep=3: 2.993693 с
+bench3 n=2000 T=3 rep=4: 2.913104 с
+bench3 n=2000 T=3 rep=5: 2.976754 с
+bench3 n=2000 T=4 rep=1: 2.414151 с
+bench3 n=2000 T=4 rep=2: 2.440755 с
+bench3 n=2000 T=4 rep=3: 2.064522 с
+bench3 n=2000 T=4 rep=4: 2.095433 с
+bench3 n=2000 T=4 rep=5: 2.119533 с
+bench3 n=2000 T=5 rep=1: 2.000626 с
+bench3 n=2000 T=5 rep=2: 2.091946 с
+bench3 n=2000 T=5 rep=3: 2.094712 с
+bench3 n=2000 T=5 rep=4: 2.096435 с
+bench3 n=2000 T=5 rep=5: 2.099892 с
+bench3 n=2000 T=6 rep=1: 1.835332 с
+bench3 n=2000 T=6 rep=2: 1.812859 с
+bench3 n=2000 T=6 rep=3: 1.798277 с
+bench3 n=2000 T=6 rep=4: 1.846336 с
+bench3 n=2000 T=6 rep=5: 1.785632 с
+bench3 n=2000 T=7 rep=1: 1.641344 с
+bench3 n=2000 T=7 rep=2: 1.597746 с
+bench3 n=2000 T=7 rep=3: 1.592969 с
+bench3 n=2000 T=7 rep=4: 1.560377 с
+bench3 n=2000 T=7 rep=5: 1.566312 с
+bench3 n=2000 T=8 rep=1: 1.409923 с
+bench3 n=2000 T=8 rep=2: 1.444719 с
+bench3 n=2000 T=8 rep=3: 1.390273 с
+bench3 n=2000 T=8 rep=4: 1.240737 с
+bench3 n=2000 T=8 rep=5: 1.568001 с
+bench3 n=2000 T=9 rep=1: 1.709658 с
+bench3 n=2000 T=9 rep=2: 1.276918 с
+bench3 n=2000 T=9 rep=3: 1.208528 с
+bench3 n=2000 T=9 rep=4: 1.382773 с
+bench3 n=2000 T=9 rep=5: 1.581222 с
+bench3 n=2000 T=10 rep=1: 1.685864 с
+bench3 n=2000 T=10 rep=2: 1.321167 с
+bench3 n=2000 T=10 rep=3: 1.410922 с
+bench3 n=2000 T=10 rep=4: 1.371342 с
+bench3 n=2000 T=10 rep=5: 1.268731 с
+bench3 n=2000 T=11 rep=1: 1.455981 с
+bench3 n=2000 T=11 rep=2: 1.227678 с
+bench3 n=2000 T=11 rep=3: 1.034889 с
+bench3 n=2000 T=11 rep=4: 0.982313 с
+bench3 n=2000 T=11 rep=5: 1.852611 с
+bench3 n=2000 T=12 rep=1: 1.559380 с
+bench3 n=2000 T=12 rep=2: 1.259491 с
+bench3 n=2000 T=12 rep=3: 1.210339 с
+bench3 n=2000 T=12 rep=4: 1.287688 с
+bench3 n=2000 T=12 rep=5: 1.176860 с
+bench3 n=2000 T=14 rep=1: 1.162061 с
+bench3 n=2000 T=14 rep=2: 1.047425 с
+bench3 n=2000 T=14 rep=3: 1.059543 с
+bench3 n=2000 T=14 rep=4: 1.202026 с
+bench3 n=2000 T=14 rep=5: 1.121165 с
+bench3 n=2000 T=16 rep=1: 1.014758 с
+bench3 n=2000 T=16 rep=2: 1.135885 с
+bench3 n=2000 T=16 rep=3: 1.109752 с
+bench3 n=2000 T=16 rep=4: 1.046985 с
+bench3 n=2000 T=16 rep=5: 1.091245 с
+bench3 n=2000 T=18 rep=1: 1.086269 с
+bench3 n=2000 T=18 rep=2: 1.032179 с
+bench3 n=2000 T=18 rep=3: 1.146967 с
+bench3 n=2000 T=18 rep=4: 1.067170 с
+bench3 n=2000 T=18 rep=5: 1.037943 с
+bench3 n=2000 T=20 rep=1: 1.341626 с
+bench3 n=2000 T=20 rep=2: 1.134764 с
+bench3 n=2000 T=20 rep=3: 1.031881 с
+bench3 n=2000 T=20 rep=4: 1.199879 с
+bench3 n=2000 T=20 rep=5: 1.076924 с
+bench3 n=2000 T=22 rep=1: 1.167536 с
+bench3 n=2000 T=22 rep=2: 1.105845 с
+bench3 n=2000 T=22 rep=3: 1.192004 с
+bench3 n=2000 T=22 rep=4: 1.531874 с
+bench3 n=2000 T=22 rep=5: 1.505206 с
+bench3 n=2000 T=24 rep=1: 1.035837 с
+bench3 n=2000 T=24 rep=2: 1.569077 с
+bench3 n=2000 T=24 rep=3: 1.205319 с
+bench3 n=2000 T=24 rep=4: 1.837350 с
+bench3 n=2000 T=24 rep=5: 1.626824 с
+bench3 n=2000 T=48 rep=1: 1.354834 с
+bench3 n=2000 T=48 rep=2: 1.251040 с
+bench3 n=2000 T=48 rep=3: 1.203759 с
+bench3 n=2000 T=48 rep=4: 1.244657 с
+bench3 n=2000 T=48 rep=5: 1.261456 с
+bench3 n=2000 T=96 rep=1: 1.225164 с
+bench3 n=2000 T=96 rep=2: 1.180118 с
+bench3 n=2000 T=96 rep=3: 1.216142 с
+bench3 n=2000 T=96 rep=4: 1.169598 с
+bench3 n=2000 T=96 rep=5: 1.201163 с
+=== суита order ===
+order n=2000 itj rep=1: 8.121925 с
+order n=2000 itj rep=2: 7.540791 с
+order n=2000 itj rep=3: 7.511462 с
+order n=2000 itj rep=4: 7.112554 с
+order n=2000 itj rep=5: 6.847286 с
+order n=2000 ijk rep=1: 112.206711 с
+order n=2000 ijk rep=2: 109.113593 с
+order n=2000 ijk rep=3: 110.022278 с
+order n=2000 ijk rep=4: 117.198822 с
+order n=2000 ijk rep=5: 114.946475 с
+=== суита tri ===
+tri n=500 static chunk=1 T=1 rep=1: 0.056746 с
+tri n=500 static chunk=1 T=1 rep=2: 0.044673 с
+tri n=500 static chunk=1 T=1 rep=3: 0.046184 с
+tri n=500 static chunk=1 T=1 rep=4: 0.048060 с
+tri n=500 static chunk=1 T=1 rep=5: 0.049326 с
+tri n=500 dynamic chunk=1 T=1 rep=1: 0.061275 с
+tri n=500 dynamic chunk=1 T=1 rep=2: 0.047647 с
+tri n=500 dynamic chunk=1 T=1 rep=3: 0.047811 с
+tri n=500 dynamic chunk=1 T=1 rep=4: 0.046915 с
+tri n=500 dynamic chunk=1 T=1 rep=5: 0.047850 с
+tri n=500 static chunk=1 T=2 rep=1: 0.039152 с
+tri n=500 static chunk=1 T=2 rep=2: 0.037703 с
+tri n=500 static chunk=1 T=2 rep=3: 0.044163 с
+tri n=500 static chunk=1 T=2 rep=4: 0.041648 с
+tri n=500 static chunk=1 T=2 rep=5: 0.046885 с
+tri n=500 dynamic chunk=1 T=2 rep=1: 0.040645 с
+tri n=500 dynamic chunk=1 T=2 rep=2: 0.028474 с
+tri n=500 dynamic chunk=1 T=2 rep=3: 0.026479 с
+tri n=500 dynamic chunk=1 T=2 rep=4: 0.037527 с
+tri n=500 dynamic chunk=1 T=2 rep=5: 0.037469 с
+tri n=500 static chunk=1 T=3 rep=1: 0.033816 с
+tri n=500 static chunk=1 T=3 rep=2: 0.033787 с
+tri n=500 static chunk=1 T=3 rep=3: 0.037576 с
+tri n=500 static chunk=1 T=3 rep=4: 0.027198 с
+tri n=500 static chunk=1 T=3 rep=5: 0.030438 с
+tri n=500 dynamic chunk=1 T=3 rep=1: 0.021678 с
+tri n=500 dynamic chunk=1 T=3 rep=2: 0.022168 с
+tri n=500 dynamic chunk=1 T=3 rep=3: 0.019462 с
+tri n=500 dynamic chunk=1 T=3 rep=4: 0.017226 с
+tri n=500 dynamic chunk=1 T=3 rep=5: 0.017881 с
+tri n=500 static chunk=1 T=4 rep=1: 0.023516 с
+tri n=500 static chunk=1 T=4 rep=2: 0.026006 с
+tri n=500 static chunk=1 T=4 rep=3: 0.026920 с
+tri n=500 static chunk=1 T=4 rep=4: 0.021647 с
+tri n=500 static chunk=1 T=4 rep=5: 0.020425 с
+tri n=500 dynamic chunk=1 T=4 rep=1: 0.022658 с
+tri n=500 dynamic chunk=1 T=4 rep=2: 0.025198 с
+tri n=500 dynamic chunk=1 T=4 rep=3: 0.019039 с
+tri n=500 dynamic chunk=1 T=4 rep=4: 0.022231 с
+tri n=500 dynamic chunk=1 T=4 rep=5: 0.016470 с
+tri n=500 static chunk=1 T=5 rep=1: 0.017333 с
+tri n=500 static chunk=1 T=5 rep=2: 0.018673 с
+tri n=500 static chunk=1 T=5 rep=3: 0.019916 с
+tri n=500 static chunk=1 T=5 rep=4: 0.020347 с
+tri n=500 static chunk=1 T=5 rep=5: 0.027622 с
+tri n=500 dynamic chunk=1 T=5 rep=1: 0.017552 с
+tri n=500 dynamic chunk=1 T=5 rep=2: 0.017667 с
+tri n=500 dynamic chunk=1 T=5 rep=3: 0.016372 с
+tri n=500 dynamic chunk=1 T=5 rep=4: 0.011892 с
+tri n=500 dynamic chunk=1 T=5 rep=5: 0.011265 с
+tri n=500 static chunk=1 T=6 rep=1: 0.016568 с
+tri n=500 static chunk=1 T=6 rep=2: 0.016432 с
+tri n=500 static chunk=1 T=6 rep=3: 0.017079 с
+tri n=500 static chunk=1 T=6 rep=4: 0.017686 с
+tri n=500 static chunk=1 T=6 rep=5: 0.022373 с
+tri n=500 dynamic chunk=1 T=6 rep=1: 0.011179 с
+tri n=500 dynamic chunk=1 T=6 rep=2: 0.013973 с
+tri n=500 dynamic chunk=1 T=6 rep=3: 0.012534 с
+tri n=500 dynamic chunk=1 T=6 rep=4: 0.012658 с
+tri n=500 dynamic chunk=1 T=6 rep=5: 0.014226 с
+tri n=500 static chunk=1 T=7 rep=1: 0.018946 с
+tri n=500 static chunk=1 T=7 rep=2: 0.016877 с
+tri n=500 static chunk=1 T=7 rep=3: 0.017637 с
+tri n=500 static chunk=1 T=7 rep=4: 0.028113 с
+tri n=500 static chunk=1 T=7 rep=5: 0.022507 с
+tri n=500 dynamic chunk=1 T=7 rep=1: 0.010951 с
+tri n=500 dynamic chunk=1 T=7 rep=2: 0.010109 с
+tri n=500 dynamic chunk=1 T=7 rep=3: 0.010679 с
+tri n=500 dynamic chunk=1 T=7 rep=4: 0.011716 с
+tri n=500 dynamic chunk=1 T=7 rep=5: 0.011781 с
+tri n=500 static chunk=1 T=8 rep=1: 0.016198 с
+tri n=500 static chunk=1 T=8 rep=2: 0.013895 с
+tri n=500 static chunk=1 T=8 rep=3: 0.014322 с
+tri n=500 static chunk=1 T=8 rep=4: 0.015168 с
+tri n=500 static chunk=1 T=8 rep=5: 0.016490 с
+tri n=500 dynamic chunk=1 T=8 rep=1: 0.014398 с
+tri n=500 dynamic chunk=1 T=8 rep=2: 0.012444 с
+tri n=500 dynamic chunk=1 T=8 rep=3: 0.012913 с
+tri n=500 dynamic chunk=1 T=8 rep=4: 0.011604 с
+tri n=500 dynamic chunk=1 T=8 rep=5: 0.009477 с
+tri n=500 static chunk=1 T=9 rep=1: 0.014649 с
+tri n=500 static chunk=1 T=9 rep=2: 0.013071 с
+tri n=500 static chunk=1 T=9 rep=3: 0.015812 с
+tri n=500 static chunk=1 T=9 rep=4: 0.015916 с
+tri n=500 static chunk=1 T=9 rep=5: 0.013191 с
+tri n=500 dynamic chunk=1 T=9 rep=1: 0.011996 с
+tri n=500 dynamic chunk=1 T=9 rep=2: 0.011013 с
+tri n=500 dynamic chunk=1 T=9 rep=3: 0.010757 с
+tri n=500 dynamic chunk=1 T=9 rep=4: 0.011101 с
+tri n=500 dynamic chunk=1 T=9 rep=5: 0.010901 с
+tri n=500 static chunk=1 T=10 rep=1: 0.014404 с
+tri n=500 static chunk=1 T=10 rep=2: 0.014799 с
+tri n=500 static chunk=1 T=10 rep=3: 0.015260 с
+tri n=500 static chunk=1 T=10 rep=4: 0.016147 с
+tri n=500 static chunk=1 T=10 rep=5: 0.017522 с
+tri n=500 dynamic chunk=1 T=10 rep=1: 0.012775 с
+tri n=500 dynamic chunk=1 T=10 rep=2: 0.010150 с
+tri n=500 dynamic chunk=1 T=10 rep=3: 0.009933 с
+tri n=500 dynamic chunk=1 T=10 rep=4: 0.009344 с
+tri n=500 dynamic chunk=1 T=10 rep=5: 0.008979 с
+tri n=500 static chunk=1 T=11 rep=1: 0.013067 с
+tri n=500 static chunk=1 T=11 rep=2: 0.012727 с
+tri n=500 static chunk=1 T=11 rep=3: 0.013491 с
+tri n=500 static chunk=1 T=11 rep=4: 0.013723 с
+tri n=500 static chunk=1 T=11 rep=5: 0.013617 с
+tri n=500 dynamic chunk=1 T=11 rep=1: 0.012377 с
+tri n=500 dynamic chunk=1 T=11 rep=2: 0.012103 с
+tri n=500 dynamic chunk=1 T=11 rep=3: 0.009803 с
+tri n=500 dynamic chunk=1 T=11 rep=4: 0.010785 с
+tri n=500 dynamic chunk=1 T=11 rep=5: 0.010275 с
+tri n=500 static chunk=1 T=12 rep=1: 0.013240 с
+tri n=500 static chunk=1 T=12 rep=2: 0.012109 с
+tri n=500 static chunk=1 T=12 rep=3: 0.015259 с
+tri n=500 static chunk=1 T=12 rep=4: 0.011753 с
+tri n=500 static chunk=1 T=12 rep=5: 0.012126 с
+tri n=500 dynamic chunk=1 T=12 rep=1: 0.013655 с
+tri n=500 dynamic chunk=1 T=12 rep=2: 0.010796 с
+tri n=500 dynamic chunk=1 T=12 rep=3: 0.009850 с
+tri n=500 dynamic chunk=1 T=12 rep=4: 0.010860 с
+tri n=500 dynamic chunk=1 T=12 rep=5: 0.011826 с
+tri n=500 static chunk=1 T=14 rep=1: 0.011891 с
+tri n=500 static chunk=1 T=14 rep=2: 0.011037 с
+tri n=500 static chunk=1 T=14 rep=3: 0.012141 с
+tri n=500 static chunk=1 T=14 rep=4: 0.015368 с
+tri n=500 static chunk=1 T=14 rep=5: 0.015382 с
+tri n=500 dynamic chunk=1 T=14 rep=1: 0.009896 с
+tri n=500 dynamic chunk=1 T=14 rep=2: 0.010243 с
+tri n=500 dynamic chunk=1 T=14 rep=3: 0.009835 с
+tri n=500 dynamic chunk=1 T=14 rep=4: 0.012342 с
+tri n=500 dynamic chunk=1 T=14 rep=5: 0.014383 с
+tri n=500 static chunk=1 T=16 rep=1: 0.011999 с
+tri n=500 static chunk=1 T=16 rep=2: 0.013689 с
+tri n=500 static chunk=1 T=16 rep=3: 0.013124 с
+tri n=500 static chunk=1 T=16 rep=4: 0.012773 с
+tri n=500 static chunk=1 T=16 rep=5: 0.011255 с
+tri n=500 dynamic chunk=1 T=16 rep=1: 0.010339 с
+tri n=500 dynamic chunk=1 T=16 rep=2: 0.011542 с
+tri n=500 dynamic chunk=1 T=16 rep=3: 0.010379 с
+tri n=500 dynamic chunk=1 T=16 rep=4: 0.013700 с
+tri n=500 dynamic chunk=1 T=16 rep=5: 0.011553 с
+tri n=500 static chunk=1 T=18 rep=1: 0.012354 с
+tri n=500 static chunk=1 T=18 rep=2: 0.011068 с
+tri n=500 static chunk=1 T=18 rep=3: 0.010878 с
+tri n=500 static chunk=1 T=18 rep=4: 0.010642 с
+tri n=500 static chunk=1 T=18 rep=5: 0.009929 с
+tri n=500 dynamic chunk=1 T=18 rep=1: 0.010129 с
+tri n=500 dynamic chunk=1 T=18 rep=2: 0.008826 с
+tri n=500 dynamic chunk=1 T=18 rep=3: 0.009787 с
+tri n=500 dynamic chunk=1 T=18 rep=4: 0.010653 с
+tri n=500 dynamic chunk=1 T=18 rep=5: 0.010735 с
+tri n=500 static chunk=1 T=20 rep=1: 0.010839 с
+tri n=500 static chunk=1 T=20 rep=2: 0.012812 с
+tri n=500 static chunk=1 T=20 rep=3: 0.009920 с
+tri n=500 static chunk=1 T=20 rep=4: 0.012304 с
+tri n=500 static chunk=1 T=20 rep=5: 0.012657 с
+tri n=500 dynamic chunk=1 T=20 rep=1: 0.011370 с
+tri n=500 dynamic chunk=1 T=20 rep=2: 0.009944 с
+tri n=500 dynamic chunk=1 T=20 rep=3: 0.009128 с
+tri n=500 dynamic chunk=1 T=20 rep=4: 0.008546 с
+tri n=500 dynamic chunk=1 T=20 rep=5: 0.014354 с
+tri n=500 static chunk=1 T=22 rep=1: 0.012973 с
+tri n=500 static chunk=1 T=22 rep=2: 0.012574 с
+tri n=500 static chunk=1 T=22 rep=3: 0.009969 с
+tri n=500 static chunk=1 T=22 rep=4: 0.010660 с
+tri n=500 static chunk=1 T=22 rep=5: 0.010604 с
+tri n=500 dynamic chunk=1 T=22 rep=1: 0.012137 с
+tri n=500 dynamic chunk=1 T=22 rep=2: 0.010448 с
+tri n=500 dynamic chunk=1 T=22 rep=3: 0.010069 с
+tri n=500 dynamic chunk=1 T=22 rep=4: 0.010554 с
+tri n=500 dynamic chunk=1 T=22 rep=5: 0.009268 с
+tri n=500 static chunk=1 T=24 rep=1: 0.010822 с
+tri n=500 static chunk=1 T=24 rep=2: 0.010671 с
+tri n=500 static chunk=1 T=24 rep=3: 0.015470 с
+tri n=500 static chunk=1 T=24 rep=4: 0.012751 с
+tri n=500 static chunk=1 T=24 rep=5: 0.016254 с
+tri n=500 dynamic chunk=1 T=24 rep=1: 0.011258 с
+tri n=500 dynamic chunk=1 T=24 rep=2: 0.010008 с
+tri n=500 dynamic chunk=1 T=24 rep=3: 0.010152 с
+tri n=500 dynamic chunk=1 T=24 rep=4: 0.009685 с
+tri n=500 dynamic chunk=1 T=24 rep=5: 0.009714 с
+tri n=500 static chunk=1 T=48 rep=1: 0.009803 с
+tri n=500 static chunk=1 T=48 rep=2: 0.010167 с
+tri n=500 static chunk=1 T=48 rep=3: 0.010629 с
+tri n=500 static chunk=1 T=48 rep=4: 0.009386 с
+tri n=500 static chunk=1 T=48 rep=5: 0.012302 с
+tri n=500 dynamic chunk=1 T=48 rep=1: 0.012699 с
+tri n=500 dynamic chunk=1 T=48 rep=2: 0.010233 с
+tri n=500 dynamic chunk=1 T=48 rep=3: 0.010166 с
+tri n=500 dynamic chunk=1 T=48 rep=4: 0.017096 с
+tri n=500 dynamic chunk=1 T=48 rep=5: 0.009434 с
+tri n=500 static chunk=1 T=96 rep=1: 0.009893 с
+tri n=500 static chunk=1 T=96 rep=2: 0.009237 с
+tri n=500 static chunk=1 T=96 rep=3: 0.010876 с
+tri n=500 static chunk=1 T=96 rep=4: 0.008155 с
+tri n=500 static chunk=1 T=96 rep=5: 0.009184 с
+tri n=500 dynamic chunk=1 T=96 rep=1: 0.009865 с
+tri n=500 dynamic chunk=1 T=96 rep=2: 0.009662 с
+tri n=500 dynamic chunk=1 T=96 rep=3: 0.009448 с
+tri n=500 dynamic chunk=1 T=96 rep=4: 0.009604 с
+tri n=500 dynamic chunk=1 T=96 rep=5: 0.009967 с
+tri n=1000 static chunk=1 T=1 rep=1: 0.392671 с
+tri n=1000 static chunk=1 T=1 rep=2: 0.397499 с
+tri n=1000 static chunk=1 T=1 rep=3: 0.406275 с
+tri n=1000 static chunk=1 T=1 rep=4: 0.389987 с
+tri n=1000 static chunk=1 T=1 rep=5: 0.408994 с
+tri n=1000 dynamic chunk=1 T=1 rep=1: 0.391631 с
+tri n=1000 dynamic chunk=1 T=1 rep=2: 0.387502 с
+tri n=1000 dynamic chunk=1 T=1 rep=3: 0.404703 с
+tri n=1000 dynamic chunk=1 T=1 rep=4: 0.399728 с
+tri n=1000 dynamic chunk=1 T=1 rep=5: 0.380834 с
+tri n=1000 static chunk=1 T=2 rep=1: 0.302201 с
+tri n=1000 static chunk=1 T=2 rep=2: 0.306507 с
+tri n=1000 static chunk=1 T=2 rep=3: 0.313417 с
+tri n=1000 static chunk=1 T=2 rep=4: 0.334219 с
+tri n=1000 static chunk=1 T=2 rep=5: 0.308270 с
+tri n=1000 dynamic chunk=1 T=2 rep=1: 0.208062 с
+tri n=1000 dynamic chunk=1 T=2 rep=2: 0.219327 с
+tri n=1000 dynamic chunk=1 T=2 rep=3: 0.224489 с
+tri n=1000 dynamic chunk=1 T=2 rep=4: 0.202835 с
+tri n=1000 dynamic chunk=1 T=2 rep=5: 0.204052 с
+tri n=1000 static chunk=1 T=3 rep=1: 0.228743 с
+tri n=1000 static chunk=1 T=3 rep=2: 0.262064 с
+tri n=1000 static chunk=1 T=3 rep=3: 0.304226 с
+tri n=1000 static chunk=1 T=3 rep=4: 0.231001 с
+tri n=1000 static chunk=1 T=3 rep=5: 0.254717 с
+tri n=1000 dynamic chunk=1 T=3 rep=1: 0.159108 с
+tri n=1000 dynamic chunk=1 T=3 rep=2: 0.146163 с
+tri n=1000 dynamic chunk=1 T=3 rep=3: 0.173718 с
+tri n=1000 dynamic chunk=1 T=3 rep=4: 0.167835 с
+tri n=1000 dynamic chunk=1 T=3 rep=5: 0.170968 с
+tri n=1000 static chunk=1 T=4 rep=1: 0.242218 с
+tri n=1000 static chunk=1 T=4 rep=2: 0.206088 с
+tri n=1000 static chunk=1 T=4 rep=3: 0.195892 с
+tri n=1000 static chunk=1 T=4 rep=4: 0.249220 с
+tri n=1000 static chunk=1 T=4 rep=5: 0.202558 с
+tri n=1000 dynamic chunk=1 T=4 rep=1: 0.127009 с
+tri n=1000 dynamic chunk=1 T=4 rep=2: 0.135318 с
+tri n=1000 dynamic chunk=1 T=4 rep=3: 0.124871 с
+tri n=1000 dynamic chunk=1 T=4 rep=4: 0.127187 с
+tri n=1000 dynamic chunk=1 T=4 rep=5: 0.133662 с
+tri n=1000 static chunk=1 T=5 rep=1: 0.170924 с
+tri n=1000 static chunk=1 T=5 rep=2: 0.166110 с
+tri n=1000 static chunk=1 T=5 rep=3: 0.167922 с
+tri n=1000 static chunk=1 T=5 rep=4: 0.190388 с
+tri n=1000 static chunk=1 T=5 rep=5: 0.177606 с
+tri n=1000 dynamic chunk=1 T=5 rep=1: 0.107103 с
+tri n=1000 dynamic chunk=1 T=5 rep=2: 0.099865 с
+tri n=1000 dynamic chunk=1 T=5 rep=3: 0.102374 с
+tri n=1000 dynamic chunk=1 T=5 rep=4: 0.102248 с
+tri n=1000 dynamic chunk=1 T=5 rep=5: 0.099540 с
+tri n=1000 static chunk=1 T=6 rep=1: 0.153047 с
+tri n=1000 static chunk=1 T=6 rep=2: 0.139347 с
+tri n=1000 static chunk=1 T=6 rep=3: 0.135391 с
+tri n=1000 static chunk=1 T=6 rep=4: 0.152279 с
+tri n=1000 static chunk=1 T=6 rep=5: 0.135763 с
+tri n=1000 dynamic chunk=1 T=6 rep=1: 0.114028 с
+tri n=1000 dynamic chunk=1 T=6 rep=2: 0.095738 с
+tri n=1000 dynamic chunk=1 T=6 rep=3: 0.084661 с
+tri n=1000 dynamic chunk=1 T=6 rep=4: 0.093296 с
+tri n=1000 dynamic chunk=1 T=6 rep=5: 0.091686 с
+tri n=1000 static chunk=1 T=7 rep=1: 0.130474 с
+tri n=1000 static chunk=1 T=7 rep=2: 0.124158 с
+tri n=1000 static chunk=1 T=7 rep=3: 0.137436 с
+tri n=1000 static chunk=1 T=7 rep=4: 0.128708 с
+tri n=1000 static chunk=1 T=7 rep=5: 0.148894 с
+tri n=1000 dynamic chunk=1 T=7 rep=1: 0.081572 с
+tri n=1000 dynamic chunk=1 T=7 rep=2: 0.101649 с
+tri n=1000 dynamic chunk=1 T=7 rep=3: 0.082613 с
+tri n=1000 dynamic chunk=1 T=7 rep=4: 0.082925 с
+tri n=1000 dynamic chunk=1 T=7 rep=5: 0.084253 с
+tri n=1000 static chunk=1 T=8 rep=1: 0.108109 с
+tri n=1000 static chunk=1 T=8 rep=2: 0.135163 с
+tri n=1000 static chunk=1 T=8 rep=3: 0.133920 с
+tri n=1000 static chunk=1 T=8 rep=4: 0.130459 с
+tri n=1000 static chunk=1 T=8 rep=5: 0.113776 с
+tri n=1000 dynamic chunk=1 T=8 rep=1: 0.081648 с
+tri n=1000 dynamic chunk=1 T=8 rep=2: 0.077590 с
+tri n=1000 dynamic chunk=1 T=8 rep=3: 0.077052 с
+tri n=1000 dynamic chunk=1 T=8 rep=4: 0.074863 с
+tri n=1000 dynamic chunk=1 T=8 rep=5: 0.080085 с
+tri n=1000 static chunk=1 T=9 rep=1: 0.113275 с
+tri n=1000 static chunk=1 T=9 rep=2: 0.129954 с
+tri n=1000 static chunk=1 T=9 rep=3: 0.144130 с
+tri n=1000 static chunk=1 T=9 rep=4: 0.125179 с
+tri n=1000 static chunk=1 T=9 rep=5: 0.115834 с
+tri n=1000 dynamic chunk=1 T=9 rep=1: 0.074871 с
+tri n=1000 dynamic chunk=1 T=9 rep=2: 0.072684 с
+tri n=1000 dynamic chunk=1 T=9 rep=3: 0.076544 с
+tri n=1000 dynamic chunk=1 T=9 rep=4: 0.083880 с
+tri n=1000 dynamic chunk=1 T=9 rep=5: 0.073902 с
+tri n=1000 static chunk=1 T=10 rep=1: 0.100772 с
+tri n=1000 static chunk=1 T=10 rep=2: 0.124630 с
+tri n=1000 static chunk=1 T=10 rep=3: 0.109589 с
+tri n=1000 static chunk=1 T=10 rep=4: 0.114278 с
+tri n=1000 static chunk=1 T=10 rep=5: 0.106927 с
+tri n=1000 dynamic chunk=1 T=10 rep=1: 0.083931 с
+tri n=1000 dynamic chunk=1 T=10 rep=2: 0.071385 с
+tri n=1000 dynamic chunk=1 T=10 rep=3: 0.069518 с
+tri n=1000 dynamic chunk=1 T=10 rep=4: 0.071087 с
+tri n=1000 dynamic chunk=1 T=10 rep=5: 0.070826 с
+tri n=1000 static chunk=1 T=11 rep=1: 0.111304 с
+tri n=1000 static chunk=1 T=11 rep=2: 0.102122 с
+tri n=1000 static chunk=1 T=11 rep=3: 0.101787 с
+tri n=1000 static chunk=1 T=11 rep=4: 0.101229 с
+tri n=1000 static chunk=1 T=11 rep=5: 0.102954 с
+tri n=1000 dynamic chunk=1 T=11 rep=1: 0.068876 с
+tri n=1000 dynamic chunk=1 T=11 rep=2: 0.072094 с
+tri n=1000 dynamic chunk=1 T=11 rep=3: 0.069227 с
+tri n=1000 dynamic chunk=1 T=11 rep=4: 0.068737 с
+tri n=1000 dynamic chunk=1 T=11 rep=5: 0.069168 с
+tri n=1000 static chunk=1 T=12 rep=1: 0.093789 с
+tri n=1000 static chunk=1 T=12 rep=2: 0.103045 с
+tri n=1000 static chunk=1 T=12 rep=3: 0.105218 с
+tri n=1000 static chunk=1 T=12 rep=4: 0.113164 с
+tri n=1000 static chunk=1 T=12 rep=5: 0.092512 с
+tri n=1000 dynamic chunk=1 T=12 rep=1: 0.083555 с
+tri n=1000 dynamic chunk=1 T=12 rep=2: 0.069417 с
+tri n=1000 dynamic chunk=1 T=12 rep=3: 0.067840 с
+tri n=1000 dynamic chunk=1 T=12 rep=4: 0.076841 с
+tri n=1000 dynamic chunk=1 T=12 rep=5: 0.069701 с
+tri n=1000 static chunk=1 T=14 rep=1: 0.085449 с
+tri n=1000 static chunk=1 T=14 rep=2: 0.086529 с
+tri n=1000 static chunk=1 T=14 rep=3: 0.088675 с
+tri n=1000 static chunk=1 T=14 rep=4: 0.093886 с
+tri n=1000 static chunk=1 T=14 rep=5: 0.088031 с
+tri n=1000 dynamic chunk=1 T=14 rep=1: 0.070183 с
+tri n=1000 dynamic chunk=1 T=14 rep=2: 0.077024 с
+tri n=1000 dynamic chunk=1 T=14 rep=3: 0.070707 с
+tri n=1000 dynamic chunk=1 T=14 rep=4: 0.067560 с
+tri n=1000 dynamic chunk=1 T=14 rep=5: 0.065710 с
+tri n=1000 static chunk=1 T=16 rep=1: 0.084355 с
+tri n=1000 static chunk=1 T=16 rep=2: 0.098627 с
+tri n=1000 static chunk=1 T=16 rep=3: 0.099219 с
+tri n=1000 static chunk=1 T=16 rep=4: 0.080077 с
+tri n=1000 static chunk=1 T=16 rep=5: 0.088226 с
+tri n=1000 dynamic chunk=1 T=16 rep=1: 0.071339 с
+tri n=1000 dynamic chunk=1 T=16 rep=2: 0.069357 с
+tri n=1000 dynamic chunk=1 T=16 rep=3: 0.089948 с
+tri n=1000 dynamic chunk=1 T=16 rep=4: 0.067544 с
+tri n=1000 dynamic chunk=1 T=16 rep=5: 0.067380 с
+tri n=1000 static chunk=1 T=18 rep=1: 0.085893 с
+tri n=1000 static chunk=1 T=18 rep=2: 0.083771 с
+tri n=1000 static chunk=1 T=18 rep=3: 0.083504 с
+tri n=1000 static chunk=1 T=18 rep=4: 0.104089 с
+tri n=1000 static chunk=1 T=18 rep=5: 0.081624 с
+tri n=1000 dynamic chunk=1 T=18 rep=1: 0.070997 с
+tri n=1000 dynamic chunk=1 T=18 rep=2: 0.074611 с
+tri n=1000 dynamic chunk=1 T=18 rep=3: 0.070560 с
+tri n=1000 dynamic chunk=1 T=18 rep=4: 0.069126 с
+tri n=1000 dynamic chunk=1 T=18 rep=5: 0.068670 с
+tri n=1000 static chunk=1 T=20 rep=1: 0.074516 с
+tri n=1000 static chunk=1 T=20 rep=2: 0.088049 с
+tri n=1000 static chunk=1 T=20 rep=3: 0.087755 с
+tri n=1000 static chunk=1 T=20 rep=4: 0.093449 с
+tri n=1000 static chunk=1 T=20 rep=5: 0.085053 с
+tri n=1000 dynamic chunk=1 T=20 rep=1: 0.067114 с
+tri n=1000 dynamic chunk=1 T=20 rep=2: 0.069509 с
+tri n=1000 dynamic chunk=1 T=20 rep=3: 0.088849 с
+tri n=1000 dynamic chunk=1 T=20 rep=4: 0.067711 с
+tri n=1000 dynamic chunk=1 T=20 rep=5: 0.069743 с
+tri n=1000 static chunk=1 T=22 rep=1: 0.085466 с
+tri n=1000 static chunk=1 T=22 rep=2: 0.088743 с
+tri n=1000 static chunk=1 T=22 rep=3: 0.097581 с
+tri n=1000 static chunk=1 T=22 rep=4: 0.079107 с
+tri n=1000 static chunk=1 T=22 rep=5: 0.074598 с
+tri n=1000 dynamic chunk=1 T=22 rep=1: 0.068066 с
+tri n=1000 dynamic chunk=1 T=22 rep=2: 0.074805 с
+tri n=1000 dynamic chunk=1 T=22 rep=3: 0.075515 с
+tri n=1000 dynamic chunk=1 T=22 rep=4: 0.079527 с
+tri n=1000 dynamic chunk=1 T=22 rep=5: 0.068366 с
+tri n=1000 static chunk=1 T=24 rep=1: 0.073840 с
+tri n=1000 static chunk=1 T=24 rep=2: 0.088768 с
+tri n=1000 static chunk=1 T=24 rep=3: 0.081879 с
+tri n=1000 static chunk=1 T=24 rep=4: 0.087635 с
+tri n=1000 static chunk=1 T=24 rep=5: 0.097766 с
+tri n=1000 dynamic chunk=1 T=24 rep=1: 0.068242 с
+tri n=1000 dynamic chunk=1 T=24 rep=2: 0.067493 с
+tri n=1000 dynamic chunk=1 T=24 rep=3: 0.079218 с
+tri n=1000 dynamic chunk=1 T=24 rep=4: 0.068481 с
+tri n=1000 dynamic chunk=1 T=24 rep=5: 0.069145 с
+tri n=1000 static chunk=1 T=48 rep=1: 0.069605 с
+tri n=1000 static chunk=1 T=48 rep=2: 0.071214 с
+tri n=1000 static chunk=1 T=48 rep=3: 0.073278 с
+tri n=1000 static chunk=1 T=48 rep=4: 0.075290 с
+tri n=1000 static chunk=1 T=48 rep=5: 0.075561 с
+tri n=1000 dynamic chunk=1 T=48 rep=1: 0.067478 с
+tri n=1000 dynamic chunk=1 T=48 rep=2: 0.068369 с
+tri n=1000 dynamic chunk=1 T=48 rep=3: 0.070313 с
+tri n=1000 dynamic chunk=1 T=48 rep=4: 0.067464 с
+tri n=1000 dynamic chunk=1 T=48 rep=5: 0.070593 с
+tri n=1000 static chunk=1 T=96 rep=1: 0.077057 с
+tri n=1000 static chunk=1 T=96 rep=2: 0.070813 с
+tri n=1000 static chunk=1 T=96 rep=3: 0.072238 с
+tri n=1000 static chunk=1 T=96 rep=4: 0.067392 с
+tri n=1000 static chunk=1 T=96 rep=5: 0.071128 с
+tri n=1000 dynamic chunk=1 T=96 rep=1: 0.067905 с
+tri n=1000 dynamic chunk=1 T=96 rep=2: 0.068375 с
+tri n=1000 dynamic chunk=1 T=96 rep=3: 0.069005 с
+tri n=1000 dynamic chunk=1 T=96 rep=4: 0.067266 с
+tri n=1000 dynamic chunk=1 T=96 rep=5: 0.085617 с
+tri n=2000 static chunk=1 T=1 rep=1: 4.016279 с
+tri n=2000 static chunk=1 T=1 rep=2: 4.521107 с
+tri n=2000 static chunk=1 T=1 rep=3: 4.564171 с
+tri n=2000 static chunk=1 T=1 rep=4: 4.293101 с
+tri n=2000 static chunk=1 T=1 rep=5: 4.244169 с
+tri n=2000 dynamic chunk=1 T=1 rep=1: 4.530938 с
+tri n=2000 dynamic chunk=1 T=1 rep=2: 4.606110 с
+tri n=2000 dynamic chunk=1 T=1 rep=3: 4.544007 с
+tri n=2000 dynamic chunk=1 T=1 rep=4: 4.553404 с
+tri n=2000 dynamic chunk=1 T=1 rep=5: 4.534485 с
+tri n=2000 static chunk=1 T=2 rep=1: 3.558926 с
+tri n=2000 static chunk=1 T=2 rep=2: 3.501537 с
+tri n=2000 static chunk=1 T=2 rep=3: 3.480711 с
+tri n=2000 static chunk=1 T=2 rep=4: 3.520865 с
+tri n=2000 static chunk=1 T=2 rep=5: 3.478508 с
+tri n=2000 dynamic chunk=1 T=2 rep=1: 2.346128 с
+tri n=2000 dynamic chunk=1 T=2 rep=2: 2.318612 с
+tri n=2000 dynamic chunk=1 T=2 rep=3: 2.349860 с
+tri n=2000 dynamic chunk=1 T=2 rep=4: 1.998775 с
+tri n=2000 dynamic chunk=1 T=2 rep=5: 2.018329 с
+tri n=2000 static chunk=1 T=3 rep=1: 2.458170 с
+tri n=2000 static chunk=1 T=3 rep=2: 2.455977 с
+tri n=2000 static chunk=1 T=3 rep=3: 2.652321 с
+tri n=2000 static chunk=1 T=3 rep=4: 2.558059 с
+tri n=2000 static chunk=1 T=3 rep=5: 2.599566 с
+tri n=2000 dynamic chunk=1 T=3 rep=1: 1.552318 с
+tri n=2000 dynamic chunk=1 T=3 rep=2: 1.566801 с
+tri n=2000 dynamic chunk=1 T=3 rep=3: 1.600118 с
+tri n=2000 dynamic chunk=1 T=3 rep=4: 1.498265 с
+tri n=2000 dynamic chunk=1 T=3 rep=5: 1.571348 с
+tri n=2000 static chunk=1 T=4 rep=1: 2.248454 с
+tri n=2000 static chunk=1 T=4 rep=2: 2.089570 с
+tri n=2000 static chunk=1 T=4 rep=3: 2.057831 с
+tri n=2000 static chunk=1 T=4 rep=4: 2.151086 с
+tri n=2000 static chunk=1 T=4 rep=5: 2.045388 с
+tri n=2000 dynamic chunk=1 T=4 rep=1: 1.266847 с
+tri n=2000 dynamic chunk=1 T=4 rep=2: 1.164829 с
+tri n=2000 dynamic chunk=1 T=4 rep=3: 1.251579 с
+tri n=2000 dynamic chunk=1 T=4 rep=4: 1.272219 с
+tri n=2000 dynamic chunk=1 T=4 rep=5: 1.285435 с
+tri n=2000 static chunk=1 T=5 rep=1: 1.777849 с
+tri n=2000 static chunk=1 T=5 rep=2: 1.761330 с
+tri n=2000 static chunk=1 T=5 rep=3: 1.985423 с
+tri n=2000 static chunk=1 T=5 rep=4: 1.791938 с
+tri n=2000 static chunk=1 T=5 rep=5: 1.705107 с
+tri n=2000 dynamic chunk=1 T=5 rep=1: 1.031727 с
+tri n=2000 dynamic chunk=1 T=5 rep=2: 1.044462 с
+tri n=2000 dynamic chunk=1 T=5 rep=3: 1.094200 с
+tri n=2000 dynamic chunk=1 T=5 rep=4: 1.029474 с
+tri n=2000 dynamic chunk=1 T=5 rep=5: 1.033555 с
+tri n=2000 static chunk=1 T=6 rep=1: 1.475458 с
+tri n=2000 static chunk=1 T=6 rep=2: 1.542132 с
+tri n=2000 static chunk=1 T=6 rep=3: 1.498036 с
+tri n=2000 static chunk=1 T=6 rep=4: 1.336793 с
+tri n=2000 static chunk=1 T=6 rep=5: 1.267246 с
+tri n=2000 dynamic chunk=1 T=6 rep=1: 0.787117 с
+tri n=2000 dynamic chunk=1 T=6 rep=2: 0.782860 с
+tri n=2000 dynamic chunk=1 T=6 rep=3: 0.806100 с
+tri n=2000 dynamic chunk=1 T=6 rep=4: 0.768745 с
+tri n=2000 dynamic chunk=1 T=6 rep=5: 0.943530 с
+tri n=2000 static chunk=1 T=7 rep=1: 1.380106 с
+tri n=2000 static chunk=1 T=7 rep=2: 1.360485 с
+tri n=2000 static chunk=1 T=7 rep=3: 1.399129 с
+tri n=2000 static chunk=1 T=7 rep=4: 1.433413 с
+tri n=2000 static chunk=1 T=7 rep=5: 1.354427 с
+tri n=2000 dynamic chunk=1 T=7 rep=1: 0.810503 с
+tri n=2000 dynamic chunk=1 T=7 rep=2: 0.802012 с
+tri n=2000 dynamic chunk=1 T=7 rep=3: 0.788262 с
+tri n=2000 dynamic chunk=1 T=7 rep=4: 0.803189 с
+tri n=2000 dynamic chunk=1 T=7 rep=5: 0.811148 с
+tri n=2000 static chunk=1 T=8 rep=1: 1.288437 с
+tri n=2000 static chunk=1 T=8 rep=2: 1.218663 с
+tri n=2000 static chunk=1 T=8 rep=3: 1.212651 с
+tri n=2000 static chunk=1 T=8 rep=4: 1.243149 с
+tri n=2000 static chunk=1 T=8 rep=5: 1.104657 с
+tri n=2000 dynamic chunk=1 T=8 rep=1: 0.613984 с
+tri n=2000 dynamic chunk=1 T=8 rep=2: 0.686041 с
+tri n=2000 dynamic chunk=1 T=8 rep=3: 0.737778 с
+tri n=2000 dynamic chunk=1 T=8 rep=4: 0.748073 с
+tri n=2000 dynamic chunk=1 T=8 rep=5: 0.766262 с
+tri n=2000 static chunk=1 T=9 rep=1: 1.111478 с
+tri n=2000 static chunk=1 T=9 rep=2: 1.156981 с
+tri n=2000 static chunk=1 T=9 rep=3: 1.130795 с
+tri n=2000 static chunk=1 T=9 rep=4: 1.187532 с
+tri n=2000 static chunk=1 T=9 rep=5: 1.115967 с
+tri n=2000 dynamic chunk=1 T=9 rep=1: 0.660285 с
+tri n=2000 dynamic chunk=1 T=9 rep=2: 0.647286 с
+tri n=2000 dynamic chunk=1 T=9 rep=3: 0.702000 с
+tri n=2000 dynamic chunk=1 T=9 rep=4: 0.651446 с
+tri n=2000 dynamic chunk=1 T=9 rep=5: 0.649262 с
+tri n=2000 static chunk=1 T=10 rep=1: 1.011888 с
+tri n=2000 static chunk=1 T=10 rep=2: 0.932071 с
+tri n=2000 static chunk=1 T=10 rep=3: 0.908855 с
+tri n=2000 static chunk=1 T=10 rep=4: 0.995364 с
+tri n=2000 static chunk=1 T=10 rep=5: 0.980461 с
+tri n=2000 dynamic chunk=1 T=10 rep=1: 0.565854 с
+tri n=2000 dynamic chunk=1 T=10 rep=2: 0.526027 с
+tri n=2000 dynamic chunk=1 T=10 rep=3: 0.518126 с
+tri n=2000 dynamic chunk=1 T=10 rep=4: 0.569236 с
+tri n=2000 dynamic chunk=1 T=10 rep=5: 0.593328 с
+tri n=2000 static chunk=1 T=11 rep=1: 0.859025 с
+tri n=2000 static chunk=1 T=11 rep=2: 0.900712 с
+tri n=2000 static chunk=1 T=11 rep=3: 0.934072 с
+tri n=2000 static chunk=1 T=11 rep=4: 0.955953 с
+tri n=2000 static chunk=1 T=11 rep=5: 0.873067 с
+tri n=2000 dynamic chunk=1 T=11 rep=1: 0.698779 с
+tri n=2000 dynamic chunk=1 T=11 rep=2: 1.007922 с
+tri n=2000 dynamic chunk=1 T=11 rep=3: 0.934445 с
+tri n=2000 dynamic chunk=1 T=11 rep=4: 0.877927 с
+tri n=2000 dynamic chunk=1 T=11 rep=5: 0.888946 с
+tri n=2000 static chunk=1 T=12 rep=1: 1.006150 с
+tri n=2000 static chunk=1 T=12 rep=2: 0.823658 с
+tri n=2000 static chunk=1 T=12 rep=3: 0.988349 с
+tri n=2000 static chunk=1 T=12 rep=4: 1.012930 с
+tri n=2000 static chunk=1 T=12 rep=5: 1.026920 с
+tri n=2000 dynamic chunk=1 T=12 rep=1: 0.608865 с
+tri n=2000 dynamic chunk=1 T=12 rep=2: 0.622498 с
+tri n=2000 dynamic chunk=1 T=12 rep=3: 0.577580 с
+tri n=2000 dynamic chunk=1 T=12 rep=4: 0.554628 с
+tri n=2000 dynamic chunk=1 T=12 rep=5: 0.536440 с
+tri n=2000 static chunk=1 T=14 rep=1: 0.761472 с
+tri n=2000 static chunk=1 T=14 rep=2: 0.780056 с
+tri n=2000 static chunk=1 T=14 rep=3: 0.755434 с
+tri n=2000 static chunk=1 T=14 rep=4: 0.751950 с
+tri n=2000 static chunk=1 T=14 rep=5: 0.760591 с
+tri n=2000 dynamic chunk=1 T=14 rep=1: 0.594496 с
+tri n=2000 dynamic chunk=1 T=14 rep=2: 0.556064 с
+tri n=2000 dynamic chunk=1 T=14 rep=3: 0.563175 с
+tri n=2000 dynamic chunk=1 T=14 rep=4: 0.543599 с
+tri n=2000 dynamic chunk=1 T=14 rep=5: 0.532223 с
+tri n=2000 static chunk=1 T=16 rep=1: 0.663936 с
+tri n=2000 static chunk=1 T=16 rep=2: 0.757175 с
+tri n=2000 static chunk=1 T=16 rep=3: 0.694601 с
+tri n=2000 static chunk=1 T=16 rep=4: 0.712424 с
+tri n=2000 static chunk=1 T=16 rep=5: 0.679357 с
+tri n=2000 dynamic chunk=1 T=16 rep=1: 0.570637 с
+tri n=2000 dynamic chunk=1 T=16 rep=2: 0.554807 с
+tri n=2000 dynamic chunk=1 T=16 rep=3: 0.537334 с
+tri n=2000 dynamic chunk=1 T=16 rep=4: 0.578347 с
+tri n=2000 dynamic chunk=1 T=16 rep=5: 0.550914 с
+tri n=2000 static chunk=1 T=18 rep=1: 0.680137 с
+tri n=2000 static chunk=1 T=18 rep=2: 0.689777 с
+tri n=2000 static chunk=1 T=18 rep=3: 0.732087 с
+tri n=2000 static chunk=1 T=18 rep=4: 0.683679 с
+tri n=2000 static chunk=1 T=18 rep=5: 0.613426 с
+tri n=2000 dynamic chunk=1 T=18 rep=1: 0.648909 с
+tri n=2000 dynamic chunk=1 T=18 rep=2: 0.549544 с
+tri n=2000 dynamic chunk=1 T=18 rep=3: 0.565348 с
+tri n=2000 dynamic chunk=1 T=18 rep=4: 0.790624 с
+tri n=2000 dynamic chunk=1 T=18 rep=5: 0.836149 с
+tri n=2000 static chunk=1 T=20 rep=1: 0.939398 с
+tri n=2000 static chunk=1 T=20 rep=2: 0.775776 с
+tri n=2000 static chunk=1 T=20 rep=3: 0.575527 с
+tri n=2000 static chunk=1 T=20 rep=4: 0.578765 с
+tri n=2000 static chunk=1 T=20 rep=5: 0.620505 с
+tri n=2000 dynamic chunk=1 T=20 rep=1: 0.453944 с
+tri n=2000 dynamic chunk=1 T=20 rep=2: 0.517538 с
+tri n=2000 dynamic chunk=1 T=20 rep=3: 0.528371 с
+tri n=2000 dynamic chunk=1 T=20 rep=4: 0.727573 с
+tri n=2000 dynamic chunk=1 T=20 rep=5: 0.706178 с
+tri n=2000 static chunk=1 T=22 rep=1: 0.903085 с
+tri n=2000 static chunk=1 T=22 rep=2: 0.713469 с
+tri n=2000 static chunk=1 T=22 rep=3: 0.613634 с
+tri n=2000 static chunk=1 T=22 rep=4: 1.051883 с
+tri n=2000 static chunk=1 T=22 rep=5: 0.764258 с
+tri n=2000 dynamic chunk=1 T=22 rep=1: 0.642947 с
+tri n=2000 dynamic chunk=1 T=22 rep=2: 0.655255 с
+tri n=2000 dynamic chunk=1 T=22 rep=3: 0.701294 с
+tri n=2000 dynamic chunk=1 T=22 rep=4: 0.709069 с
+tri n=2000 dynamic chunk=1 T=22 rep=5: 0.671963 с
+tri n=2000 static chunk=1 T=24 rep=1: 0.718034 с
+tri n=2000 static chunk=1 T=24 rep=2: 0.763541 с
+tri n=2000 static chunk=1 T=24 rep=3: 0.757983 с
+tri n=2000 static chunk=1 T=24 rep=4: 0.730385 с
+tri n=2000 static chunk=1 T=24 rep=5: 0.748180 с
+tri n=2000 dynamic chunk=1 T=24 rep=1: 0.701711 с
+tri n=2000 dynamic chunk=1 T=24 rep=2: 0.693528 с
+tri n=2000 dynamic chunk=1 T=24 rep=3: 0.705136 с
+tri n=2000 dynamic chunk=1 T=24 rep=4: 0.690174 с
+tri n=2000 dynamic chunk=1 T=24 rep=5: 0.650041 с
+tri n=2000 static chunk=1 T=48 rep=1: 0.723063 с
+tri n=2000 static chunk=1 T=48 rep=2: 0.703371 с
+tri n=2000 static chunk=1 T=48 rep=3: 0.752461 с
+tri n=2000 static chunk=1 T=48 rep=4: 1.017706 с
+tri n=2000 static chunk=1 T=48 rep=5: 1.004663 с
+tri n=2000 dynamic chunk=1 T=48 rep=1: 1.098172 с
+tri n=2000 dynamic chunk=1 T=48 rep=2: 0.955391 с
+tri n=2000 dynamic chunk=1 T=48 rep=3: 0.866753 с
+tri n=2000 dynamic chunk=1 T=48 rep=4: 0.960657 с
+tri n=2000 dynamic chunk=1 T=48 rep=5: 0.902101 с
+tri n=2000 static chunk=1 T=96 rep=1: 0.932524 с
+tri n=2000 static chunk=1 T=96 rep=2: 1.004431 с
+tri n=2000 static chunk=1 T=96 rep=3: 0.950654 с
+tri n=2000 static chunk=1 T=96 rep=4: 1.140159 с
+tri n=2000 static chunk=1 T=96 rep=5: 0.909798 с
+tri n=2000 dynamic chunk=1 T=96 rep=1: 0.953095 с
+tri n=2000 dynamic chunk=1 T=96 rep=2: 1.005056 с
+tri n=2000 dynamic chunk=1 T=96 rep=3: 1.005178 с
+tri n=2000 dynamic chunk=1 T=96 rep=4: 0.981425 с
+tri n=2000 dynamic chunk=1 T=96 rep=5: 0.858798 с
+=== суита ipc ===
+ipc n=500 T=11 rep=1: передача 0.033154 с, умножение 0.035115 с
+ipc n=500 T=11 rep=2: передача 0.019554 с, умножение 0.035117 с
+ipc n=500 T=11 rep=3: передача 0.027492 с, умножение 0.028195 с
+ipc n=500 T=11 rep=4: передача 0.020660 с, умножение 0.024315 с
+ipc n=500 T=11 rep=5: передача 0.016529 с, умножение 0.030807 с
+ipc n=1000 T=11 rep=1: передача 0.071132 с, умножение 0.170295 с
+ipc n=1000 T=11 rep=2: передача 0.057878 с, умножение 0.265571 с
+ipc n=1000 T=11 rep=3: передача 0.058340 с, умножение 0.207859 с
+ipc n=1000 T=11 rep=4: передача 0.079737 с, умножение 0.227541 с
+ipc n=1000 T=11 rep=5: передача 0.069758 с, умножение 0.240554 с
+ipc n=2000 T=11 rep=1: передача 0.383932 с, умножение 1.890655 с
+ipc n=2000 T=11 rep=2: передача 0.231660 с, умножение 2.108901 с
+ipc n=2000 T=11 rep=3: передача 0.299075 с, умножение 2.031537 с
+ipc n=2000 T=11 rep=4: передача 0.292924 с, умножение 2.079993 с
+ipc n=2000 T=11 rep=5: передача 0.276409 с, умножение 1.598642 с
+=== суита pow ===
+pow pool n=800 p=6 T=1 rep=1: 16.788667 с
+pow pool n=800 p=6 T=1 rep=2: 14.303081 с
+pow pool n=800 p=6 T=1 rep=3: 13.954546 с
+pow pool n=800 p=6 T=1 rep=4: 13.749084 с
+pow pool n=800 p=6 T=1 rep=5: 13.329886 с
+pow pool n=800 p=6 T=2 rep=1: 5.702053 с
+pow pool n=800 p=6 T=2 rep=2: 5.592065 с
+pow pool n=800 p=6 T=2 rep=3: 5.623708 с
+pow pool n=800 p=6 T=2 rep=4: 5.454385 с
+pow pool n=800 p=6 T=2 rep=5: 5.432718 с
+pow pool n=800 p=6 T=3 rep=1: 3.476761 с
+pow pool n=800 p=6 T=3 rep=2: 3.596481 с
+pow pool n=800 p=6 T=3 rep=3: 3.718956 с
+pow pool n=800 p=6 T=3 rep=4: 3.662366 с
+pow pool n=800 p=6 T=3 rep=5: 3.549945 с
+pow pool n=800 p=6 T=4 rep=1: 2.858666 с
+pow pool n=800 p=6 T=4 rep=2: 2.810469 с
+pow pool n=800 p=6 T=4 rep=3: 2.613487 с
+pow pool n=800 p=6 T=4 rep=4: 2.874685 с
+pow pool n=800 p=6 T=4 rep=5: 2.881368 с
+pow pool n=800 p=6 T=5 rep=1: 2.499405 с
+pow pool n=800 p=6 T=5 rep=2: 2.512363 с
+pow pool n=800 p=6 T=5 rep=3: 2.617031 с
+pow pool n=800 p=6 T=5 rep=4: 2.900880 с
+pow pool n=800 p=6 T=5 rep=5: 2.836824 с
+pow pool n=800 p=6 T=6 rep=1: 2.534363 с
+pow pool n=800 p=6 T=6 rep=2: 2.511380 с
+pow pool n=800 p=6 T=6 rep=3: 2.429113 с
+pow pool n=800 p=6 T=6 rep=4: 2.439142 с
+pow pool n=800 p=6 T=6 rep=5: 2.456021 с
+pow pool n=800 p=6 T=7 rep=1: 2.243043 с
+pow pool n=800 p=6 T=7 rep=2: 2.242476 с
+pow pool n=800 p=6 T=7 rep=3: 2.235382 с
+pow pool n=800 p=6 T=7 rep=4: 2.232153 с
+pow pool n=800 p=6 T=7 rep=5: 2.227007 с
+pow pool n=800 p=6 T=8 rep=1: 2.101018 с
+pow pool n=800 p=6 T=8 rep=2: 2.010831 с
+pow pool n=800 p=6 T=8 rep=3: 2.040524 с
+pow pool n=800 p=6 T=8 rep=4: 2.023529 с
+pow pool n=800 p=6 T=8 rep=5: 2.021502 с
+pow pool n=800 p=6 T=9 rep=1: 1.840118 с
+pow pool n=800 p=6 T=9 rep=2: 1.859690 с
+pow pool n=800 p=6 T=9 rep=3: 1.857692 с
+pow pool n=800 p=6 T=9 rep=4: 1.882343 с
+pow pool n=800 p=6 T=9 rep=5: 1.800182 с
+pow pool n=800 p=6 T=10 rep=1: 1.758846 с
+pow pool n=800 p=6 T=10 rep=2: 1.713564 с
+pow pool n=800 p=6 T=10 rep=3: 1.731174 с
+pow pool n=800 p=6 T=10 rep=4: 1.731813 с
+pow pool n=800 p=6 T=10 rep=5: 1.705535 с
+pow pool n=800 p=6 T=11 rep=1: 1.656579 с
+pow pool n=800 p=6 T=11 rep=2: 1.626378 с
+pow pool n=800 p=6 T=11 rep=3: 1.637109 с
+pow pool n=800 p=6 T=11 rep=4: 1.661463 с
+pow pool n=800 p=6 T=11 rep=5: 1.643578 с
+pow pool n=800 p=6 T=12 rep=1: 1.677700 с
+pow pool n=800 p=6 T=12 rep=2: 1.648788 с
+pow pool n=800 p=6 T=12 rep=3: 1.660503 с
+pow pool n=800 p=6 T=12 rep=4: 1.665660 с
+pow pool n=800 p=6 T=12 rep=5: 1.630063 с
+pow pool n=800 p=6 T=14 rep=1: 1.648364 с
+pow pool n=800 p=6 T=14 rep=2: 1.643900 с
+pow pool n=800 p=6 T=14 rep=3: 1.612169 с
+pow pool n=800 p=6 T=14 rep=4: 1.682279 с
+pow pool n=800 p=6 T=14 rep=5: 1.632901 с
+pow pool n=800 p=6 T=16 rep=1: 1.660928 с
+pow pool n=800 p=6 T=16 rep=2: 1.673478 с
+pow pool n=800 p=6 T=16 rep=3: 1.642441 с
+pow pool n=800 p=6 T=16 rep=4: 1.652768 с
+pow pool n=800 p=6 T=16 rep=5: 1.642794 с
+pow pool n=800 p=6 T=18 rep=1: 1.626411 с
+pow pool n=800 p=6 T=18 rep=2: 1.628228 с
+pow pool n=800 p=6 T=18 rep=3: 1.746148 с
+pow pool n=800 p=6 T=18 rep=4: 1.646175 с
+pow pool n=800 p=6 T=18 rep=5: 1.671226 с
+pow pool n=800 p=6 T=20 rep=1: 1.625886 с
+pow pool n=800 p=6 T=20 rep=2: 1.642688 с
+pow pool n=800 p=6 T=20 rep=3: 1.607315 с
+pow pool n=800 p=6 T=20 rep=4: 1.636261 с
+pow pool n=800 p=6 T=20 rep=5: 1.656942 с
+pow pool n=800 p=6 T=22 rep=1: 1.645991 с
+pow pool n=800 p=6 T=22 rep=2: 1.649842 с
+pow pool n=800 p=6 T=22 rep=3: 1.635129 с
+pow pool n=800 p=6 T=22 rep=4: 1.669040 с
+pow pool n=800 p=6 T=22 rep=5: 1.639782 с
+pow pool n=800 p=6 T=24 rep=1: 1.654967 с
+pow pool n=800 p=6 T=24 rep=2: 1.656692 с
+pow pool n=800 p=6 T=24 rep=3: 1.698920 с
+pow pool n=800 p=6 T=24 rep=4: 1.613504 с
+pow pool n=800 p=6 T=24 rep=5: 1.614982 с
+pow pool n=800 p=6 T=48 rep=1: 1.639070 с
+pow pool n=800 p=6 T=48 rep=2: 1.607713 с
+pow pool n=800 p=6 T=48 rep=3: 1.637037 с
+pow pool n=800 p=6 T=48 rep=4: 1.628935 с
+pow pool n=800 p=6 T=48 rep=5: 1.640764 с
+pow pool n=800 p=6 T=96 rep=1: 1.582261 с
+pow pool n=800 p=6 T=96 rep=2: 1.627830 с
+pow pool n=800 p=6 T=96 rep=3: 1.613735 с
+pow pool n=800 p=6 T=96 rep=4: 1.635468 с
+pow pool n=800 p=6 T=96 rep=5: 1.634944 с
+pow recreate n=800 p=6 T=1 rep=1: 14.220481 с
+pow recreate n=800 p=6 T=1 rep=2: 14.094590 с
+pow recreate n=800 p=6 T=1 rep=3: 14.300627 с
+pow recreate n=800 p=6 T=1 rep=4: 14.382929 с
+pow recreate n=800 p=6 T=1 rep=5: 13.761402 с
+pow recreate n=800 p=6 T=2 rep=1: 5.702003 с
+pow recreate n=800 p=6 T=2 rep=2: 5.699150 с
+pow recreate n=800 p=6 T=2 rep=3: 5.698966 с
+pow recreate n=800 p=6 T=2 rep=4: 5.658485 с
+pow recreate n=800 p=6 T=2 rep=5: 5.674490 с
+pow recreate n=800 p=6 T=3 rep=1: 3.722969 с
+pow recreate n=800 p=6 T=3 rep=2: 3.736556 с
+pow recreate n=800 p=6 T=3 rep=3: 3.702662 с
+pow recreate n=800 p=6 T=3 rep=4: 3.788990 с
+pow recreate n=800 p=6 T=3 rep=5: 3.755975 с
+pow recreate n=800 p=6 T=4 rep=1: 3.234945 с
+pow recreate n=800 p=6 T=4 rep=2: 3.092035 с
+pow recreate n=800 p=6 T=4 rep=3: 3.049847 с
+pow recreate n=800 p=6 T=4 rep=4: 3.155612 с
+pow recreate n=800 p=6 T=4 rep=5: 3.135108 с
+pow recreate n=800 p=6 T=5 rep=1: 2.804601 с
+pow recreate n=800 p=6 T=5 rep=2: 2.777383 с
+pow recreate n=800 p=6 T=5 rep=3: 2.754994 с
+pow recreate n=800 p=6 T=5 rep=4: 2.690526 с
+pow recreate n=800 p=6 T=5 rep=5: 2.753776 с
+pow recreate n=800 p=6 T=6 rep=1: 2.527305 с
+pow recreate n=800 p=6 T=6 rep=2: 2.557999 с
+pow recreate n=800 p=6 T=6 rep=3: 2.452170 с
+pow recreate n=800 p=6 T=6 rep=4: 2.437654 с
+pow recreate n=800 p=6 T=6 rep=5: 2.533762 с
+pow recreate n=800 p=6 T=7 rep=1: 2.264382 с
+pow recreate n=800 p=6 T=7 rep=2: 2.272676 с
+pow recreate n=800 p=6 T=7 rep=3: 2.297391 с
+pow recreate n=800 p=6 T=7 rep=4: 2.226310 с
+pow recreate n=800 p=6 T=7 rep=5: 2.225702 с
+pow recreate n=800 p=6 T=8 rep=1: 2.047324 с
+pow recreate n=800 p=6 T=8 rep=2: 2.038374 с
+pow recreate n=800 p=6 T=8 rep=3: 2.044754 с
+pow recreate n=800 p=6 T=8 rep=4: 2.023861 с
+pow recreate n=800 p=6 T=8 rep=5: 2.020707 с
+pow recreate n=800 p=6 T=9 rep=1: 1.875086 с
+pow recreate n=800 p=6 T=9 rep=2: 1.868094 с
+pow recreate n=800 p=6 T=9 rep=3: 1.851261 с
+pow recreate n=800 p=6 T=9 rep=4: 1.854640 с
+pow recreate n=800 p=6 T=9 rep=5: 1.850365 с
+pow recreate n=800 p=6 T=10 rep=1: 1.690101 с
+pow recreate n=800 p=6 T=10 rep=2: 1.720845 с
+pow recreate n=800 p=6 T=10 rep=3: 1.721809 с
+pow recreate n=800 p=6 T=10 rep=4: 1.715226 с
+pow recreate n=800 p=6 T=10 rep=5: 1.723486 с
+pow recreate n=800 p=6 T=11 rep=1: 1.698715 с
+pow recreate n=800 p=6 T=11 rep=2: 1.652925 с
+pow recreate n=800 p=6 T=11 rep=3: 1.637093 с
+pow recreate n=800 p=6 T=11 rep=4: 1.655522 с
+pow recreate n=800 p=6 T=11 rep=5: 1.659728 с
+pow recreate n=800 p=6 T=12 rep=1: 1.658202 с
+pow recreate n=800 p=6 T=12 rep=2: 1.723073 с
+pow recreate n=800 p=6 T=12 rep=3: 1.633904 с
+pow recreate n=800 p=6 T=12 rep=4: 1.666611 с
+pow recreate n=800 p=6 T=12 rep=5: 1.710259 с
+pow recreate n=800 p=6 T=14 rep=1: 1.652204 с
+pow recreate n=800 p=6 T=14 rep=2: 1.657650 с
+pow recreate n=800 p=6 T=14 rep=3: 1.640951 с
+pow recreate n=800 p=6 T=14 rep=4: 1.665745 с
+pow recreate n=800 p=6 T=14 rep=5: 1.659259 с
+pow recreate n=800 p=6 T=16 rep=1: 1.669294 с
+pow recreate n=800 p=6 T=16 rep=2: 1.670521 с
+pow recreate n=800 p=6 T=16 rep=3: 1.630922 с
+pow recreate n=800 p=6 T=16 rep=4: 1.620384 с
+pow recreate n=800 p=6 T=16 rep=5: 1.624739 с
+pow recreate n=800 p=6 T=18 rep=1: 1.656200 с
+pow recreate n=800 p=6 T=18 rep=2: 1.639780 с
+pow recreate n=800 p=6 T=18 rep=3: 1.594254 с
+pow recreate n=800 p=6 T=18 rep=4: 1.657898 с
+pow recreate n=800 p=6 T=18 rep=5: 1.675407 с
+pow recreate n=800 p=6 T=20 rep=1: 1.704697 с
+pow recreate n=800 p=6 T=20 rep=2: 1.654312 с
+pow recreate n=800 p=6 T=20 rep=3: 1.640703 с
+pow recreate n=800 p=6 T=20 rep=4: 1.660111 с
+pow recreate n=800 p=6 T=20 rep=5: 1.676322 с
+pow recreate n=800 p=6 T=22 rep=1: 2.143364 с
+pow recreate n=800 p=6 T=22 rep=2: 1.998841 с
+pow recreate n=800 p=6 T=22 rep=3: 1.480183 с
+pow recreate n=800 p=6 T=22 rep=4: 1.616273 с
+pow recreate n=800 p=6 T=22 rep=5: 1.680269 с
+pow recreate n=800 p=6 T=24 rep=1: 1.668289 с
+pow recreate n=800 p=6 T=24 rep=2: 1.720585 с
+pow recreate n=800 p=6 T=24 rep=3: 1.748294 с
+pow recreate n=800 p=6 T=24 rep=4: 1.716685 с
+pow recreate n=800 p=6 T=24 rep=5: 1.724381 с
+pow recreate n=800 p=6 T=48 rep=1: 1.688431 с
+pow recreate n=800 p=6 T=48 rep=2: 1.717855 с
+pow recreate n=800 p=6 T=48 rep=3: 1.756293 с
+pow recreate n=800 p=6 T=48 rep=4: 2.022201 с
+pow recreate n=800 p=6 T=48 rep=5: 1.866793 с
+pow recreate n=800 p=6 T=96 rep=1: 2.342370 с
+pow recreate n=800 p=6 T=96 rep=2: 2.080767 с
+pow recreate n=800 p=6 T=96 rep=3: 2.193279 с
+pow recreate n=800 p=6 T=96 rep=4: 1.833882 с
+pow recreate n=800 p=6 T=96 rep=5: 1.662369 с
+готово, CSV в results
+BENCH_EXIT=0
