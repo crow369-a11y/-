@@ -92,9 +92,14 @@ def main():
         ax.plot(threads, ys, marker="o", label=f"{n}×{n}")
     ideal = list(range(1, threads[-1] + 1))
     ax.plot(ideal, ideal, "--", color="gray", label="Идеальное ускорение S = T")
-    # Ограничиваем Y интересной областью: линии идеала до 96 сделали бы
+    # Ограничиваем Y интересной областью: линия идеала S=T до 96 сделала бы
     # кривые данных плоской полоской у нуля.
-    ymax = 12
+    smax = 0.0
+    for _n in sizes:
+        _t1 = times[(str(_n), "1")]
+        for _t in threads:
+            smax = max(smax, _t1 / times[(str(_n), str(_t))])
+    ymax = max(12, int(smax) + 2)
     ax.set_ylim(0, ymax)
     ax.set_xlim(0, max(threads) * 1.02)
     for x, lab, style, dy in ((args.pcores, f"Физические ядра ({args.pcores})", ":", 0.95),
@@ -216,6 +221,8 @@ def main():
              marker="s", linestyle="--", label="Воркеры создаются заново")
     ideal = list(range(1, pthreads[-1] + 1))
     ax2.plot(ideal, ideal, "--", color="gray", label="Идеальное ускорение S = T")
+    pmax = max(pool_t1 / ptimes[("pool", str(t))] for t in pthreads)
+    ax2.set_ylim(0, max(12, int(pmax) + 2))
     ax2.set_title(f"A^{p} для матрицы {n}×{n}: ускорение")
     ax2.set_xlabel("Число потоков")
     ax2.set_ylabel("Ускорение, раз")

@@ -24,6 +24,7 @@ import (
 	"flag"
 	"fmt"
 	"os"
+	"runtime"
 	"path/filepath"
 	"regexp"
 	"sort"
@@ -167,9 +168,17 @@ func parseIntList(s string) []int {
 	return out
 }
 
+// exeName добавляет .exe на Windows.
+func (b *bench) exeName(name string) string {
+	if runtime.GOOS == "windows" {
+		return name + ".exe"
+	}
+	return name
+}
+
 // runOnce запускает программу, возвращает (время умножения, контрольная сумма).
 func (b *bench) runOnce(exe string, args ...string) (seconds float64, checksum int64) {
-	out, err := capture(filepath.Join(b.bin, exe), args...)
+	out, err := capture(filepath.Join(b.bin, b.exeName(exe)), args...)
 	if err != nil || reFailed.MatchString(out) {
 		fmt.Fprintf(os.Stderr, "программа %s завершилась аварийно:\n%s\n", exe, out)
 		os.Exit(1)
@@ -280,7 +289,7 @@ func (b *bench) ipc() {
 	for _, n := range b.sizes {
 		var expected int64
 		for rep := 1; rep <= b.reps; rep++ {
-			out, err := capture(filepath.Join(b.bin, "ipcmul"), itoa(n), itoa(n), itoa(n), itoa(th),
+			out, err := capture(filepath.Join(b.bin, b.exeName("ipcmul")), itoa(n), itoa(n), itoa(n), itoa(th),
 				"-gen="+filepath.Join(b.bin, genName()), "-progress=false", "-seed=42")
 			if err != nil || reFailed.MatchString(out) {
 				fmt.Fprintf(os.Stderr, "ipcmul завершился аварийно:\n%s\n", out)
